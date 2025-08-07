@@ -1,0 +1,11 @@
+# Python-generated files
+__pycache__/
+*.py[oc]
+
+
+# Virtual environments
+.venv
+.env
+
+# Dependency Lock 
+uv.lock
